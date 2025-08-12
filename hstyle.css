@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+ background-image: url('https://images.template.net/wp-content/uploads/2016/11/08105259/Product-Background-T-Shirt-Mock-Up.jpg'); /* Replace with your background image */
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+   min-height: 100vh;
+ }
+ .container {
+      background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+       padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+       text-align: center;
+      animation: fadeIn 1s ease;
+    }
+
+    .login-signup {
+        margin: 20px;
+        padding: 20px;
+        animation: slideIn 1s ease;
+    }
+    
+    h1 {
+        font-size: 36px;
+        color: #333;
+    }    
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #ffcc00; /* Luxury gold color */
+        border: none;
+        border-radius: 5px;
+        color: #fff;
+        font-size: 18px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+    
+    button:hover {
+        background-color: #22df51;
+    }
+    
+    .separator {
+        display: flex;
+        align-items: center;
+        margin: 20px 0;
+    }
+    
+    .separator hr {
+        flex-grow: 1;
+        height: 1px;
+        background-color: #999;
+        border: none;
+    }
+    
+    .separator span {
+        margin: 0 10px;
+        color: #555;
+    }
+    
+    /* Keyframe animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 6;
+        }
+    }
+    
+    @keyframes slideIn {
+        from {
+            transform: translatey(-50px);
+        }
+        to {
+            transform: translatey(0px);
+        }
+    }    

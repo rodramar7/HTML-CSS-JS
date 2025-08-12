@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+ background-image: url('https://images.template.net/wp-content/uploads/2016/11/08105259/Product-Background-T-Shirt-Mock-Up.jpg'); /* Replace with your background image */
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+   min-height: 100vh;
+ }
+ .container {
+      background-color: rgba(233, 236, 241, 0.8); /* Semi-transparent white background */
+       padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+       text-align: center;
+      animation: fadeIn 3s ease;
+    }/* Add this CSS to your STY.CSS file */
+/* Add this to your STY.CSS file */
+.header {
+    background-color: #f1f1f1;
+    padding: 10px ;
+    text-align: center;
+  }
+  
+  /* Style the top navigation bar */
+  .topnav {
+    overflow: hidden;
+    background-color: #333;
+  }
+  
+  /* Style the topnav links */
+  .topnav a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+  /* Change color on hover */
+  .topnav a:hover {
+    background-color: #ddd;
+    color: black;}
+.REM{
+    text-align: left; /* Center-align the content */
+    font-family:'Times New Roman', Times, serif;
+}
+
+.login-form {
+    text-align: center; /* Left-align the form content */
+}
+
+/* Style the label to appear before the checkbox */
+label[for="Remember"] {
+    display: inline-block;
+    margin-right: 10px; /* Add spacing between label and checkbox */
+}
+
+/* Adjust the checkbox position */
+input[type="checkbox"]#Remember {
+    vertical-align: middle;
+}
+
+
+
+
+.login-signup {
+    margin: 20px;
+    padding: 20px;
+    animation: slideIn 1s ease;
+}
+
+h1 {
+    font-size: 36px;
+    color: #333;
+}
+
+form {
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #efebeb;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #ffcc00; /* Highlight border on focus */
+}
+
+button {
+    width: 110%;
+    padding: 10px;
+    background-color: #ffcc00; /* Luxury gold color */
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: rgba(32, 232, 149, 0.756);
+    animation: alternate;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.separator hr {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #999;
+    border: none;
+}
+
+.separator span {
+    margin: 0 10px;
+    color: #555;
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 6;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translatey(-50px);
+    }
+    to {
+        transform: translatey(0px);
+    }
+}
+.swag{
+    width: 100%;
+    padding: 10px;
+    background-color: #1c9bea48; /* Luxury gold color */
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.swag:hover {
+    background-color: #da121238;
+}
